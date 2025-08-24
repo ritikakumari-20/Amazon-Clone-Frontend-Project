@@ -1,0 +1,552 @@
+*{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+}
+   
+
+.navbar{
+    position: fixed;
+    top:0px;
+    z-index: 1000;
+
+    height: 60px;
+    width: 100%;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+    
+    color: white;
+    background-color: black;
+    
+}
+
+#Amazon-logo{
+
+    height: 50px;
+    width: 50px;
+   
+    background-image: url("/aLogo3.png");
+    background-size: cover;
+    
+}
+
+.border:hover{
+    border : 2px solid white;
+    border-radius: 7px;
+}
+
+#Location{
+   
+    height: 50px;
+    width: 100px;
+    
+    display:flex;
+    align-items: center;
+
+    .loctext{
+        display:flex;
+        flex-direction: column;
+        line-height: 1.2px;
+
+    }
+    
+    p{
+        margin-left: 3px;
+        margin-top: 0px;
+        font-family: Arial, Helvetica, sans-serif;
+        font-weight: 400;
+        line-height: 14px;
+        
+    }
+   
+    
+    #upperLoc{
+        font-size: 0.7rem;
+        color : rgba(255,255,255,0.5);
+       /* margin-left: 15px;*/
+       
+    }
+   
+}
+
+#Search{
+    display:flex;
+    align-items: center;
+   
+    text-align: center;
+    height: 50px;
+    width: 415px; 
+    
+    justify-content: space-evenly;
+    
+}
+select{
+    height:40px;
+    width:80px;
+    border-top-left-radius: 5px;
+    border-bottom-left-radius: 5px;
+    color:black;
+    background-color: rgb(212, 211, 211);
+    text-align: center;
+    
+}
+
+select:hover{
+    background-color: white;
+}
+
+input{
+    text-align: center;   
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 14px;
+    background-color: white; 
+    height: 40px;
+    width: 300px; 
+    margin-left: 1px;
+    margin-right: 1px;
+    
+}
+
+button{
+    background-color: rgb(238, 187, 92);
+    height: 40px;
+    width: 40px;
+    border-top-right-radius: 5px;
+    border-bottom-right-radius: 5px;
+}
+button:hover{
+    background-color: orange;
+}
+
+.AcLi{
+    height : 50px;
+    font-family: Arial, Helvetica, sans-serif;
+    display:flex;
+    flex-direction: column;
+    justify-content: center;
+    #uppertext{
+        font-size: 0.7rem;
+        color : white;
+    }
+   
+}
+#cart{
+    height: 50px;
+    width: 80px;
+    display:flex;
+    align-items: center;
+    
+    font-family: Arial, Helvetica, sans-serif;
+    i{
+        font-size: 30px;
+    }
+}
+
+.ReOr{
+    height:50px;
+    width: 80px;
+    font-family: Arial, Helvetica, sans-serif;
+    display:flex;
+    flex-direction: column;
+    justify-content: center;
+    #return{
+        font-size: 0.7rem;
+        color : white;
+    }
+
+}
+
+
+
+
+/*second bar */
+#secondbar{
+    height:50px;
+    width:100%;
+    background-color: rgb(5, 39, 67);
+    
+    display:flex;
+    justify-content: space-evenly;
+    align-items: center;
+    margin-top:60px;
+    a{
+    font-family: 'Times New Roman', Times, serif;
+    text-decoration: none;
+    color:white;
+    }
+}
+
+   
+.border2:hover{
+    padding-top: 13px;
+    padding-bottom: 13px;
+    padding-left: 2px;
+    padding-right: 2px;
+    border : 1px solid white;
+    border-radius: 5px;
+    font-style: bold;
+}
+.hero{
+    height:350px;
+    width:100%;
+    background-image: url(/bg2.jpg);
+    background-size:cover ;
+    background-position: center -10px;
+    background-repeat: no-repeat;
+
+    display: flex;
+    align-items: flex-end;
+    justify-content: center;
+}
+    
+#hero-msg{
+        height: 40px;
+        width: 90%;
+        background-color: white;
+        color: black;
+        font-size: 14px;
+        display:flex;
+        align-items: center;
+        justify-content: center;
+        margin-bottom: 50px;
+
+        a{
+            text-decoration: none;
+            color:rgb(6, 99, 160);
+        }
+    }
+
+/*image box*/
+.ImageBoxContainer{
+    height : 400px;
+    width: 100%;
+    background-color:rgba(82, 65, 50, 0.494);
+    
+    display: flex;
+    flex-direction: row;
+    justify-content: space-evenly;
+    align-items: center;
+}
+.Boxes{
+    height : 340px;
+    width: 340px;
+    background-color:white;
+  
+    display:flex;
+   
+    align-content: center;
+    align-items: center;
+    justify-content: center;
+   
+}
+
+.box1content{
+    display:flex;
+    flex-direction: column;
+    gap: 15px;
+    font-family: Arial, Helvetica, sans-serif;
+    p{
+        color: black;
+        font-family: Arial, Helvetica, sans-serif;
+        font-size: 11px;
+    }
+    a{
+        text-decoration: none;
+        color:#2162a1;
+        font-size: 13px;
+    }
+}
+
+.b2{
+    padding-left: 20px;
+}
+.innerbox{
+    height : 100px;
+    width: 140px;
+    border: 1px solid black;
+   
+}
+.mxplayer{
+    height: 300px;
+    width:100%;
+    background-color:rgba(214, 208, 204, 0.6) ;
+
+    display:flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.LongImage{
+    height: 350px;
+    width:100%;
+    background-color:rgba(232, 230, 228, 0.6) ;
+
+    display:flex;
+    align-items: center;
+    justify-content: center;
+    
+}
+.LongImageContainer
+{
+    height: 300px;
+    width: 95%;
+    background-color: white;
+    
+    .text{
+        display :inline-flex;
+        gap: 20px;
+        height:60px;
+        width:100%;
+        padding:20px; 
+        font-family: Arial, Helvetica, sans-serif;
+        a{
+            text-decoration: none;
+            color:#2162a1;
+            font-size:16px ;
+        }
+    }
+    #smallimages{
+        height: 225px;
+        width: 100%;
+        display: flex;
+        align-items: center;
+        justify-content: space-evenly;
+
+    }
+}
+/*footer*/
+.signin{
+    height: 200px;
+    width:100%;
+    
+    display:flex;
+    align-items: center;
+    #signincontent{
+        height:150px;
+        width:100%;
+        border-top: 1px solid rgba(191, 189, 186, 0.614) ;
+        border-bottom: 1px solid rgba(191, 189, 186, 0.614) ;
+
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        gap: 5px;
+
+        font-family: Arial, Helvetica, sans-serif;
+        #button{
+            height: 30px;
+            width: 190px;
+            background-color: rgb(229, 209, 54);
+            border-radius: 30px;
+
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            color:black;
+            text-decoration: none;
+
+        }
+        #button:hover{
+            background-color: rgb(232, 232, 47);
+        }
+        p{
+            font-size: 12px;
+        
+            a{
+                color: #2162a1;
+            }
+        }
+    }
+}
+#backtotop{
+    height: 60px;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    
+    background-color: rgba(7, 47, 66, 0.861);
+    
+    text-decoration: none;
+    color: white;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 14px;
+    
+}
+
+#backtotop:hover{
+    background-color:rgba(23, 74, 97, 0.861) ;
+}
+
+/*Know Us more*/
+.knowusmore{
+    height: 400px;
+    width:100%;
+    background-color:rgba(15, 40, 53, 0.963);
+    color: white; 
+    
+    display:flex;
+    gap:5px;
+    font-family: Arial, Helvetica, sans-serif;
+    padding-left: 40px;
+    padding-right: 20px;
+  /*  border-bottom:2px solid  1px solid rgba(191, 189, 186, 0.614) ;*/
+
+}
+.knowContent1{
+        height: 300px;
+        width: 20rem;
+        
+        border-bottom:rgba(143, 139, 139, 0.836);
+        display:flex;
+        flex-direction: column;
+        align-content: center;
+        align-items: baseline;
+        
+       
+        padding-top:30px;
+        padding-left: 40px;
+        
+        
+        align-items:baseline;
+        gap:15px;
+
+        a{
+            font-size: 14px;
+            color:rgba(245, 235, 235, 0.836) ;
+            text-decoration: none;
+        }
+        a:hover{
+            text-decoration: underline;
+        }
+}
+.knowsmall{
+    height: 100px;
+    width: 100%;
+    background-color: rgba(12, 39, 54, 0.962);
+    border-top: 1px solid rgba(245, 235, 235, 0.323) ;
+    
+    display: flex;
+    justify-content: center;
+   
+    align-items: center;
+
+    p{
+        height: 35px;
+        width:150px;
+        color:rgb(182, 178, 178);
+        display:flex;
+        justify-content: center;
+        align-items: center;
+        border: 1px solid white;
+        border-radius: 5px;
+        margin: 10px;
+        select{
+            height: 20px;
+            width: 80px;
+            border-radius: 5px;
+            background-color: rgba(15, 40, 53, 0.963);
+            color:white;
+            border: none;
+        }
+    }
+    p:hover{
+        color: white;
+    }
+    a{
+        text-decoration: none;
+        color :rgba(245, 235, 235, 0.836) ;
+    }
+    a:hover{
+        color: white;
+    }
+}
+
+/*Last Footer */
+.lastfooter{
+    height: 240px;
+    width: 100%;
+    background-color: rgba(4, 20, 28, 0.962);
+
+    display:flex;
+    align-items: center;
+    justify-content: center;
+}
+.lastfootercontent{
+        height : 200px;
+        width: 990px;
+        color:white;
+
+        display:flex;
+        
+}
+       
+  
+.innerfooterbox{
+    height:200px ;
+    width:160px;
+   
+    .upperbox{
+        height: 50%;
+        width:100%;
+    }
+    .lowerbox{
+        height: 50%;
+        width:100%;
+    }
+   a{
+        text-decoration: none;
+        margin-left: 30px;
+        font-size: 14px;
+        color:#999;
+        display:inline-block;
+   }
+    
+    h4{
+        color: rgb(213, 212, 212);
+        font-family: Arial, Helvetica, sans-serif;
+    }
+   
+    a:hover{
+        text-decoration: underline;
+    }
+}
+
+/*copy write*/
+.copywrite{  
+    height:50px;
+    width:100%;
+    font-size: 14px;
+    color: rgb(213, 212, 212);
+    background-color: rgba(4, 20, 28, 0.962); 
+}
+
+.uppercontent{
+    height:50%;
+    width:100%;
+    
+    text-align: center;
+    display:flex;
+    align-items: center;
+    justify-content: center;
+    gap:20px;
+    
+    a{
+        color: rgb(213, 212, 212);
+        text-decoration: none;
+    }
+    a:hover{
+        text-decoration:underline;
+    }
+
+}
+.lowercontent{
+    height: 50%;
+    width:100%;
+   
+    display: flex;
+    justify-content: center;   
+}
